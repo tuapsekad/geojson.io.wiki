@@ -7,6 +7,8 @@ Welcome to the geojson.io wiki!
 * [Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 
+***
+
 
 * [КАК ВЕСТИ ВЕБ-САЙТ ВЕЖЛИВО С ПОМОЩЬЮ SCRAPY](https://blog.scrapinghub.com/2016/08/25/how-to-crawl-the-web-politely-with-scrapy/)
 * [Сканирование с помощью Scrapy - Формы AJAX и бесконечная прокрутка](http://www.scrapingauthority.com/scrapy-ajax)
