@@ -13,3 +13,7 @@ Welcome to the geojson.io wiki!
 * [КАК ВЕСТИ ВЕБ-САЙТ ВЕЖЛИВО С ПОМОЩЬЮ SCRAPY](https://blog.scrapinghub.com/2016/08/25/how-to-crawl-the-web-politely-with-scrapy/)
 * [Сканирование с помощью Scrapy - Формы AJAX и бесконечная прокрутка](http://www.scrapingauthority.com/scrapy-ajax)
 * [Scrapy Cloud](http://www.scrapingauthority.com/2016/11/21/scrapy-cloud/)
+
+***
+* http://armrus.org/
+* https://egrn.club
