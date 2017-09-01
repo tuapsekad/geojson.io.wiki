@@ -17,3 +17,6 @@ Welcome to the geojson.io wiki!
 ***
 * http://armrus.org/
 * https://egrn.club
+
+***
+* https://www.weblancer.net/
